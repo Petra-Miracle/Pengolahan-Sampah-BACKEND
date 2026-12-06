@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+psycopg2-binary
+python-dotenv
+
+# Dependensi tambahan untuk Fase 1/2 saat model asli (bukan dummy) dipasang:
+# opencv-python-headless
+# scikit-learn
+# scikit-image
+# joblib
+# numpy
