@@ -4,10 +4,10 @@ python-multipart
 pillow
 psycopg2-binary
 python-dotenv
+opencv-python-headless
+numpy
 
-# Dependensi tambahan untuk Fase 1/2 saat model asli (bukan dummy) dipasang:
-# opencv-python-headless
+# Dependensi tambahan untuk Fase 1 saat model hasil training sungguhan
+# (bukan heuristik model/rules.py) dipasang menggantikan klasifikasi:
 # scikit-learn
-# scikit-image
 # joblib
-# numpy
